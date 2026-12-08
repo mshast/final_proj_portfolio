@@ -1,0 +1,75 @@
+/*
+The following code was written with help from the following resource: https://www.w3schools.com/css/css3_fonts.asp
+This resource contained information regarding how to use custom downloaded fonts on a webpage, which I modified to suit my specific downloaded font.
+This resource was used for the @font-face sections below.
+*/
+
+@font-face {
+    font-family: paper;
+    src: url(../fonts/PaperMono-Regular.woff2);
+}
+
+@font-face {
+    font-family: paper;
+    src: url(../fonts/PaperMono-Bold.woff2);
+    font-weight: bold;
+}
+
+html{
+    background-color: black;
+}
+
+body{
+    font-family: paper;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    font-size: 24px;
+}
+
+/*
+The following code was written with help from the following resource: https://www.w3schools.com/css/css3_flexbox_container.asp
+*/
+
+#scroll{
+    border: 5px solid rgb(0, 157, 255);
+    border-radius: 5%;
+    background-color: rgb(0, 157, 255);
+    padding: 5px;
+    color: black;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+
+#title{
+    text-align: center;
+    font-size: 1250%;
+    background: -webkit-linear-gradient(#fff, rgb(0, 157, 255));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 350px;
+    margin-bottom: 0px;
+}
+
+/* The code above for text color was written with the help of the following resource: https://cssgradient.io/blog/css-gradient-text/
+This resource contained information on how to have gradients on text in CSS. I used the underlying structure: clipping a background color to my text and setting my text transparent, while changing the color to suit my needs.*/
+
+#subtitle{
+    text-align: center;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+#aboutMe{
+    margin-top: 1000px;
+    margin-bottom: 50px;
+}
+
+
+footer{
+    background-color: rgb(0, 157, 255);
+    color: black;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
