@@ -7,8 +7,102 @@
     <title>Favorite Classes</title>
 </head>
 <body>
+    <nav>
+        <a href="index.html">Main Page</a>
+        <a href="classes.html">Classes</a>
+        <a href="projects.html">Projects</a>
+        <a href="resources.html">Useful Resources</a>
+    </nav>
     <header>
-        <h1 id="title">Favorite Classes</h1>
+        <h1 id="title2">Favorite Classes</h1>
     </header>
+
+    <main>
+        <section id="classExplanation">
+            <h3>Favorite Classes</h3>
+            <p>Below are a some of my favorite or most interesting classes I've taken at the University of Michigan. When you hover over the cards, you'll be able to click a show details button, and as a result after clicking, you'll see an expanded view with more details about it.</p><br>
+            <h3 id="gridHeaderC">Classes</h3>
+        </section><br>
+
+        <section id="classGrid">
+            <section id="classGridItem" class="eecs280">
+                <h3>EECS 280</h3>
+                <button id="details280">Show Details</button>
+                <dialog id="eecs280" closedby="any">
+                    <h3>EECS 280</h3>
+                    <p>EECS 280 was one of the first two EECS Courses I took as a student here. For those who may not know, EECS 280 is an intro to data structures course.
+                    Essentially, you learnt aspects of object oriented programming and some basic data structures, and via projects and exams, your knowledge is tested.
+                    My experience with EECS 280 was pretty straightforward. I had to use an override, but that process was also pretty simple. Once in the class, it was a bit late so all my projects were solo.
+                    Overall, I was able to do pretty well, getting a B in the class. There were some things I could have done better with on the exams, but otherwise I'm happy with my score.
+                    For those taking the course: number 1 word of advice: start early. Studying, projects, actually watching lectures, all of it. Believe me, it saves you a ton of time when it comes down to midterm and finals season.</p>
+                </dialog>
+            </section>
+            <section id="classGridItem" class="eecs203">
+                <h3>EECS 203</h3>
+                <button id="details203">Show Details</button>
+                <dialog id="eecs203" closedby="any">
+                    <h3>EECS 203</h3>
+                <p>EECS 203, Discrete Math, was the other of the two EECS courses I took freshman semester. A lot of my friends took this pairing together, me included, and it's a really common pairing for when people get through the prerequisites for both courses.
+                    Here, this class can be boiled down to proofs. Your goal in this class is using logic to solve problems. Two great examples are proving that the product of an even and odd number is even, and proving that the square root of 2 is irrational.
+                    Looking at those two, it can seem a bit difficult, but you learn different proof techniques and other concepts to help break down these questions into concrete proofs.
+                    My experience in this course was a lot less fun than 280, and that's purely because it took me a lot of time to truly understand the concepts of Discrete Math. However, I was able to get a B+ in this course, which I am happy about.
+                    My advice? Just like 280, <strong>start early.</strong> I tended to procrastinate the homeworks, which wasn't a lot of fun the night it was due, but starting early gives you time to truly work through the problems to get better scores and to understand the concepts better.</p>
+            </section>
+            <section id="classGridItem" class="eecs281">
+                <h3>EECS 281</h3>
+                <button id="details281">Show Details</button>
+                <dialog id="eecs281" closedby="any">
+                    <h3>EECS 281</h3>
+                <p>EECS 281: Data Structures and Algorithms. For many prospective CS students, even in places outside of Michigan, know the course under the name Data Structures and Algorithms. This class builds off of EECS 280, polishing up data structures, teaching you new ones, and teaching you new algorithms for a variety of situations.
+                    The split can mainly be more data structures in the first half and more algorithms in the second, but both topics are still equally stressed in both parts of the course. For me, this class was a lot harder than EECS 280 or 203, and it definitely took some getting used to.
+                    My result in the class was a B, which again, there was room for improvement but I'm not mad at it. I might sound like a broken record at this point, but if you guessed my advice was to start early, you'd be correct. The projects are a lot more intensive than EECS 280, so it's paramount that you give yourself enough time to actually work through it.
+                    As well, this was the first class I went to office hours for due to struggles on the projects, and it did help a lot with understanding the concepts and how I could address my gaps of those concepts in my code. In all, <strong>start early and use office hours to your advantage.</strong>
+                </p>
+                </dialog>
+            </section>
+            <section id="classGridItem" class="eecs370">
+                <h3>EECS 370</h3>
+                <button id="details370">Show Details</button>
+                <dialog id="eecs370" closedby="any">
+                    <h3>EECS 370</h3>
+                <p>EECS 370 is all about computer organization. Think hardware and embedded systems. This was the first class not coding in C++ and this was also a challenging course up there with EECS 281. To me, the main difference is 370 took more time to grasp concepts, while 281 had the larger workload, not that 370's is that much smaller. 
+                    I'm still in the course right now as this initial version of the website is published, but as of now, I feel like the biggest challenge is truly grasping the lecture concepts. For the projects in this course, the amount you have to code is less than EECS 281. The difference is that here, your code needs to match logically with lecture concepts.
+                    Sure, other classes also need to match up with lecture concepts, but typically in 280 and 281, the concepts are tools used in the project. Here, the project is the concept, so it can be confusing to pick up, but if you understand the concept in its entireity, it makes projects a LOT easier.
+                    My advice for this class is just like 281: <strong>Start early and go to office hours.</strong> Again, office hours are there to help you and can REALLY help you with grasping concepts. 
+                </p>
+                </dialog>
+            </section>
+            <section id="classGridItem" class="engr100">
+                <h3>ENGR 100 - Section 400</h3>
+                <button id="details100">Show Details</button>
+                <dialog id="engr100" closedby="any">
+                    <h3>ENGR 100</h3>
+                <p>ENGR 100 is an intro to engineering course with multiple different sections. Each section has a different topic, and my section, section 400, was all about autonomous vehicles. Initially, you will have some solo and duo lab assignments, but the main part of this course is the group project.
+                    As a team of 4, you will be tasked with creating an autonomous vehicle that can perform some amount of tasks. I stay this vague as I really don't know how the syllabus has changed, but in my year, it was an autonomous car. Alongside the technical aspect, this class is also about technical communication, which means reports.
+                    This is the first class I made progress reports and final reports in, and with the help of a team, it makes the process a whole lot easier. I was lucky to have an incredible team, and it made my life so much easier when it came down to it.
+                    My advice? You can't control who your teammates are, but everything else is up to your group. Make a GC, plan out roles, and make sure to communicate. As an assignment, there was a group contract that you four sign to make sure everyone is doing their part as well.
+                    In all, <strong>Communicate with each other.</strong> It clears up confusion, makes moving onto tasks much easier, and overall makes the process of a group project so much easier.
+                </p>
+                </dialog>
+            </section>
+            <section id="classGridItem" class="si338">
+                <h3>SI 338</h3>
+                <button id="details338">Show Details</button>
+                <dialog id="si338" closedby="any">
+                    <h3>SI 338</h3>
+                <p>SI 338 is about web development and accessible development. Before taking this class, I had already come in with a lot of web-dev knowledge, considering my background of mainly full-stack development. However, this class was really interesting to me, because it taught me about a really valuable part of websites that I missed when shippping: accessibility.
+                    A lot of times, when building websites, you think aobut what looks the coolest and adding features that seem interesting to interest viewers. However, some of these changes can leave a website inaccessible for some people, which leads to a reduction in traffic and, in cases where sales in involved, a loss of revenue.
+                    So, this class helped me learn about best practices when coding with HTML/CSS/JS and these lessons will stick with me for future development. For this class, my advice is just to experiment and make the most of what you learn. You will have opportunities to showcase what you've learnt, and in those, try new things and experiment.
+                    You learn a lot more, it makes the class more fun, and if your experiments go well, you end up with an accessible website that also is interesting to visitors.
+                </p>
+                </dialog>
+            </section>
+        </section>
+
+        <!--Code for the following using the dialog element was wrriten with the help of the following: https://www.w3schools.com/html/html5_dialog.asp
+        This reference provided the proper syntax for a dialog element, as well as an example that I modified in use for this project.-->
+    </main>
 </body>
+<script src="js/classes.js"></script>
+<!--Script tag written with help from source: https://www.w3schools.com/tags/att_script_src.asp. This source contained the proper syntax for using a script tag and linking JS files.-->
 </html>

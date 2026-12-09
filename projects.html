@@ -7,6 +7,54 @@
     <title>Projects</title>
 </head>
 <body>
-    <h1 id="title">Projects</h1>
+    <nav>
+        <a href="index.html">Main Page</a>
+        <a href="classes.html">Classes</a>
+        <a href="projects.html">Projects</a>
+        <a href="resources.html">Useful Resources</a>
+    </nav>
+    <header>
+        <h1 id="title3">Projects</h1>
+    </header>
+
+
+    <main>
+        <section id="projExplanation">
+            <h2>Favorite Projects</h2>
+            <p>Below are a some of my favorite projects that I've built. Just like classes, click on the boxes and you'll be able to see more details about it.</p><br>
+            <h2 id="gridHeaderP">Projects</h2>
+        </section><br>
+
+        <section id="projFlex">
+            <section id="projFlexItem">
+                <h3>Guardian</h3>
+                <p>Guardian was a project me and three others worked on for MHacks, the hackathon hosted here at Michigan. Our primary task was tackling the problem of overcharging by hospitals: hospitals can potentially overcharge patients, and to contest you need itemized bills.
+                    For people who may not know the process, seeing that bill as the one they need to pay can lead to a loss, overpaying for a procedure that didn't cost that much at all. Our solution was building an AI agent that does the hard work for you: requests and defends any missed charges on an itemized bill.
+                    With this project, we were able to win 3rd place for the Capital One Track at MHacks, but the interest part is honestly the potential of the product outside the scope of a 24 hour hackathon. For more information, linked below is the project's repo. 
+                </p>
+                <a href="https://github.com/SNBest1/medical-bill-guardian" id="Github">Guardian Repo</a>
+            </section>
+            <section id="projFlexItem">
+                <h3>Docs Lite</h3>
+                <p>This project was mainly for my own interest and for learning more full-stack development along with my first ever collaborative project. What do I mean by that? This project essentially lets users work on documents, just like Google Docs.
+                    This project helped me learn about web sockets and using CRDTs (essentially just a data type that mathematically assigns priority for actions). This way, we can handle multiple connections, changes stored in a database allow persistence, and no user conflicts occur, allowing for a seamless experience.
+                    For more information regarding the project, the button below will take you to the Github Repo for this project.
+                </p>
+                <a href="https://github.com/mihir-shastry/docs_lite" id="Github">Docs Lite Repo</a>
+            </section>
+            <section id="projFlexItem">
+                <h3>NBA Analytics</h3>
+                <p>I'm a big fan of the NBA, and one of my project ideas was seeing how I use utilize statistics to get a better picture of the teams in the league and the players. Already existing sites act like data aggregators, but my plan was to use that data and get actual analytics out of it.
+                    Using the NBA Stats API, along with retry logic and rate limiting, this app scrapes recent data regarding players and computes stats, some straight from the API and others calculated with a mix of them. Afterwards, you can compare players, see the most optimal lineups, and more.
+                    For further information, visit the Github Repo, linked below with the button.
+                    <a href="https://github.com/mihir-shastry/nba-ops-ai" id="Github">NBA Analytics Repo</a>
+                </p>
+            </section>
+        </section>
+
+        <!--Code for the following using the dialog element was wrriten with the help of the following: https://www.w3schools.com/html/html5_dialog.asp
+        This reference provided the proper syntax for a dialog element, as well as an example that I modified in use for this project.-->
+    </main>
+
 </body>
 </html>

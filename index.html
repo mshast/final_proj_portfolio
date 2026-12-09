@@ -8,31 +8,26 @@
 </head>
 <body>
     <nav>
-        <a href="classes.html">Classes</a>
-        <a href="projects.html">Projects</a>
-        <a href="resources.html">Useful Resources</a>
+        <a href="index.html" id="main">Main Page</a>
+        <a href="classes.html" id="classes">Classes</a>
+        <a href="projects.html" id="proj">Projects</a>
+        <a href="resources.html" id="resources">Useful Resources</a>
     </nav>
 
     <header>
-        <h1 id="title">Hi, I'm Mihir!</h1>
+        <h1 id="title1">Hi, I'm Mihir!</h1>
         <h2 id="subtitle">A current sophomore at the University of Michigan studying Computer Science Engineering.</h2>
+        <a href=#aboutMe id="scroll">Find out more!</a>
     </header>
 
     <main id="content">
-
-    <section id="scroll-button">
-        <a href=#aboutMe id="scroll">Scroll Down</a>
-    </section>
+    <!--Idea for hiding main content until button is pushed was inspired by the following resource: https://www.w3schools.com/css/css_display.asp. For a function onClick that loads content, I wanted to see how I could hide content, and thus saw setting display to none would allow that, so I kept content in main due to inspiration from this.-->
 
     <section id="aboutMe">
         <h3>About Me</h3>
         <p>
             Hello! My name is Mihir Shastry. I'm a sophomore at the University of Michigan, and I'm studying Computer Science Engineering.
-        </p>
-        <p>
             My main drive for programming is a combination of two things: building cool and interesting projects with new technologies and new methods to keep learning about the continuously evolving field that is Computer Science, and building tools that can help people in their day to day lives. 
-        </p>
-        <p>
             Outside of my classwork and projects, I'm a big fan of the NBA, NFL, and soccer, specifically the Lakers, the Dolphins, and FC Barcelona. As well, I'm a student barista on campus, which goes hand in hand with my love for coffee. 
         </p>
     </section>
@@ -60,4 +55,6 @@
     </footer>
     
 </body>
+<script src="js/main.js"></script>
+<!--Script tag written with help from source: https://www.w3schools.com/tags/att_script_src.asp. This source contained the proper syntax for using a script tag and linking JS files.-->
 </html>

@@ -17,6 +17,16 @@ This resource was used for the @font-face sections below.
 
 html{
     background-color: black;
+    scroll-behavior: smooth;
+}
+/*
+The code above was written with the help of the following resource: https://www.w3schools.com/howto/howto_css_smooth_scroll.asp
+This resource contained content about smooth scrolling, something I wanted to implement in my own code.
+*/
+
+
+nav a{
+    color: white;
 }
 
 body{
@@ -24,11 +34,22 @@ body{
     color: white;
     display: flex;
     flex-direction: column;
-    font-size: 24px;
+}
+
+nav{
+    display: flex;
+    justify-content: space-between;
+}
+
+header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 /*
 The following code was written with help from the following resource: https://www.w3schools.com/css/css3_flexbox_container.asp
+
 */
 
 #scroll{
@@ -39,15 +60,46 @@ The following code was written with help from the following resource: https://ww
     color: black;
     margin-top: 5px;
     margin-bottom: 5px;
+    text-decoration: none;
 }
 
-#title{
+#title1{
     text-align: center;
-    font-size: 1250%;
+    font-size: 1100%;
     background: -webkit-linear-gradient(#fff, rgb(0, 157, 255));
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    margin-top: 350px;
+    margin-top: 150px;
+    margin-bottom: 0px;
+}
+
+#title2{
+    text-align: center;
+    font-size: 1100%;
+    background: -webkit-linear-gradient(#fff, rgb(13, 224, 94));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 150px;
+    margin-bottom: 0px;
+}
+
+#title3{
+    text-align: center;
+    font-size: 1100%;
+    background: -webkit-linear-gradient(#fff, rgb(150, 6, 240));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 150px;
+    margin-bottom: 0px;
+}
+
+#title4{
+    text-align: center;
+    font-size: 1100%;
+    background: -webkit-linear-gradient(#fff, rgb(249, 217, 7));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-top: 150px;
     margin-bottom: 0px;
 }
 
@@ -61,15 +113,108 @@ This resource contained information on how to have gradients on text in CSS. I u
 }
 
 #aboutMe{
-    margin-top: 1000px;
-    margin-bottom: 50px;
+    display: grid;
+    grid-template-columns: 1fr 5fr;
+    border: 5px solid rgb(0, 157, 255) ;
+    margin: 10px 10px 50px 10px;
+    padding: 5px;
+    
+}
+
+#aboutMe h3{
+    background-color: rgb(0 157 255);
 }
 
 
 footer{
     background-color: rgb(0, 157, 255);
     color: black;
-    text-align: center;
+    text-align: left;
+}
+
+#content{
+    display: none;
+    margin-top: 500px;
+}
+
+#classGrid{
+    margin: 5px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
+}
+
+#classGridItem{
+    border: 5px solid rgb(13, 224, 94);
     display: flex;
-    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    transition: font-size 1s, background-color 1s;
+}
+
+nav{
+    transition: background-color 2s;
+    text-align: center;
+}
+
+#classGridItem button{
+    display: none;
+    font: paper;
+}
+
+#classGridItem:hover{
+    color: black;
+    background-color: rgb(13, 224, 94);
+    font-size: 40px;
+}
+
+#classGridItem:hover button{
+    display: flex;
+    font: paper;
+}
+
+/* 
+The code for the transition was written with the help of the following resource: https://www.w3schools.com/css/css3_transitions.asp
+This resource provided the proper syntax for the transition property along with an explain pretty fit to what I needed, so I used the site as reference for my own transition.
+*/
+
+/*
+The code for the GridItem:hover button was written with the help of the following resource: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Selector_structure
+This resource contains the kinds of selectures and combinations of them, which inspired me to do s combination selector with a psuedoclass, as it's definition of a compound selector is what inspired me.
+*/
+
+dialog{
+    border-radius: 45px;
+    margin: 20px;
+    position: absolute;
+    top: 45%;
+    font-size: 30px;
+}
+
+dialog::backdrop{
+    background: rgba(0, 0, 0, 0.65);
+}
+
+/*
+Code for the following using the dialog element was wrriten with the help of the following: https://www.w3schools.com/html/html5_dialog.asp
+his reference provided the proper syntax for a dialog element, as well as an example that I modified in use for this project, and for this specific section, provided code for a backdrop for a dialog, which I modified for my specific use case.
+
+*/
+
+button{
+    font-family: paper;
+    font-size: 16px;
+}
+
+/*
+Code above was written with the help of the following resource: https://www.w3schools.com/css/css3_buttons.asp
+The resource linked above shows how I could style a button, which I used as a reference for my own buttons.
+*/
+
+#main:hover{
+    background-color: rgb(0, 157, 255);
 }
