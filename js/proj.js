@@ -17,9 +17,7 @@ This tutorial from W3Schools shows how to create a typewriter-like effect on tex
 The second tutorial was to help with determining what event was needed for an eventListener to toggle the animation whenever a page loads.
 */
 
-document.querySelector("#detailsGuard").addEventListener("click",  function(){
-      document.querySelector("#guard").showModal();
-}
+
 
 
 /* The code above was written with the help of the following resource: https://www.w3schools.com/html/html5_dialog.asp 
