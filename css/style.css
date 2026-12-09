@@ -41,6 +41,7 @@ body{
 nav{
     display: flex;
     justify-content: space-evenly;
+    font-size: 40px;
 }
 
 header{
@@ -294,6 +295,26 @@ The resource linked above shows how I could style a button, which I used as a re
     color: black;
 }
 
+
+#projFlex{
+    margin: 5px;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 500px;
+}
+
+#projFlexItem{
+    border: 5px solid rgb(150, 6, 240);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: 50px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    text-align: center;
+    transition: font-size 1s, background-color 1s;
+}
+
 #projFlex button{
     display: none;
     font: paper;
@@ -301,7 +322,7 @@ The resource linked above shows how I could style a button, which I used as a re
 
 #projFlex:hover{
     color: black;
-    background-color: rgb(13, 224, 94);
+    background-color: rgb(150, 6, 240);
     font-size: 40px;
 }
 
