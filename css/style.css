@@ -25,6 +25,11 @@ The code above was written with the help of the following resource: https://www.
 This resource contained content about smooth scrolling, something I wanted to implement in my own code.
 */
 
+nav{
+    border: #fff 5px solid;
+    border-radius: 45px;
+    padding: 15px;
+}
 
 nav a{
     color: white;
@@ -299,8 +304,8 @@ The resource linked above shows how I could style a button, which I used as a re
 #projFlex{
     margin: 5px;
     display: grid;
-    grid-template-columns: 1fr;
-    gap: 500px;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 50px;
 }
 
 #projFlexItem{
@@ -320,16 +325,17 @@ The resource linked above shows how I could style a button, which I used as a re
     font: paper;
 }
 
-#projFlex:hover{
+#projFlexItem:hover{
     color: black;
     background-color: rgb(150, 6, 240);
     font-size: 40px;
 }
 
-#projFlex:hover button{
+#projFlexItem:hover button{
     display: flex;
     font: paper;
 }
+
 
 /* 
 The code for the transition in projFlex was written with the help of the following resource: https://www.w3schools.com/css/css3_transitions.asp
@@ -340,3 +346,21 @@ This resource provided the proper syntax for the transition property along with 
 The code for the projFlex:hover button was written with the help of the following resource: https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Selectors/Selector_structure
 This resource contains the kinds of selectures and combinations of them, which inspired me to do s combination selector with a psuedoclass, as it's definition of a compound selector is what inspired me.
 */
+
+a{
+    color: white;
+}
+
+#footer1{
+    color:black
+}
+
+#footer2{
+    color:black
+}
+#footer3{
+    color:white
+}
+#footer4{
+    color:black
+}
