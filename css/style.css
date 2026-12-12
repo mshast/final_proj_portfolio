@@ -4,6 +4,10 @@ This resource contained information regarding how to use custom downloaded fonts
 This resource was used for the @font-face sections below.
 */
 
+/* 
+The code below was written with the help of the following resource: https://paper.design/mono
+The resource was the resource that provided the specific font files that I then used for this project.
+*/
 @font-face {
     font-family: paper;
     src: url(../fonts/PaperMono-Regular.woff2);
